@@ -1,0 +1,46 @@
+:root{--bg:#F6F5F1;--fg:#15171C;--mut:#5B5F6A;--lin:#DEDCD4;--card:#FFFFFF;--ac:#2F4BE0;--ac2:#E8ECFF;--esc:#11131A}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.1;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.cx{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.barra{border-bottom:1px solid var(--lin)}
+.barra .cx{display:flex;align-items:center;justify-content:space-between;padding-block:18px;gap:16px}
+.marca{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:20px;text-decoration:none;letter-spacing:-.02em}
+.marca b{color:var(--ac)}
+.barra nav{display:flex;gap:22px;font-size:15px}
+.barra nav a{text-decoration:none;color:var(--mut)}
+.barra nav a:hover{color:var(--fg)}
+.heroi{padding-block:88px 72px}
+.etq{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ac)}
+.heroi h1{font-size:clamp(40px,7vw,76px);margin-top:16px;max-width:15ch}
+.heroi p{font-size:20px;color:var(--mut);max-width:58ch;margin:24px 0 0}
+.botoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.bt{display:inline-block;padding:14px 22px;border-radius:999px;background:var(--fg);color:var(--bg);text-decoration:none;font-weight:600}
+.bt.sec{background:transparent;color:var(--fg);border:1px solid var(--lin)}
+section{padding-block:72px;border-top:1px solid var(--lin)}
+section h2{font-size:clamp(28px,4vw,40px);max-width:22ch}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:36px}
+.card{background:var(--card);border:1px solid var(--lin);border-radius:18px;padding:26px;min-width:0}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{margin:0;color:var(--mut);font-size:16px}
+.num{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--ac);font-size:14px;letter-spacing:.08em;margin-bottom:14px;display:block}
+.app{display:flex;gap:24px;align-items:center;flex-wrap:wrap;background:var(--esc);color:#fff;border-radius:24px;padding:32px;margin-top:36px}
+.app img{width:84px;height:84px;border-radius:20px;flex:none}
+.app div{min-width:0;flex:1 1 280px}
+.app h3{font-size:26px}
+.app p{margin:6px 0 0;color:#C9CCD6}
+.app a{color:#fff;font-weight:600}
+.contato{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:start}
+.contato>*{min-width:0}
+.dados{background:var(--card);border:1px solid var(--lin);border-radius:18px;padding:26px;font-size:16px}
+.dados dt{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-top:14px}
+.dados dt:first-child{margin-top:0}
+.dados dd{margin:2px 0 0;overflow-wrap:anywhere}
+.rod{border-top:1px solid var(--lin);padding-block:32px;font-size:14px;color:var(--mut)}
+.rod .cx{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.texto{max-width:70ch;padding-block:64px}
+.texto h1{font-size:40px;margin-bottom:8px}
+.texto h2{font-size:22px;margin-top:32px}
+@media (max-width:760px){.contato{grid-template-columns:1fr}.barra nav a:not(:last-child){display:none}.heroi{padding-block:56px 48px}}
